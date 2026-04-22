@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Rana Engineers</title>
+  <meta name="description" content="Contact Rana Engineers for civil engineering, transportation, traffic, drainage, or foundation inspection services in Dallas/Plano, Texas." />
+  <link rel="icon" type="image/png" href="/images/Logo_2-removebg-preview.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand">
+      <img src="/images/Logo_2-removebg-preview.png" alt="Rana Engineers" />
+      <div class="brand-text">
+        <span class="brand-name">Rana Engineers</span>
+        <span class="brand-tag">Civil Engineering</span>
+      </div>
+    </a>
+    <button class="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav">
+      <a href="/">Home</a>
+      <a href="/services.html">Services</a>
+      <a href="/projects.html">Projects</a>
+      <a href="/about.html">About Us</a>
+      <a href="/blog/">Blog</a>
+      <a href="/contact.html" class="btn active">Get Started</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>Tell us about your project and we&rsquo;ll get back within one business day.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="item">
+          <div class="icon">&#x2709;&#xFE0F;</div>
+          <div>
+            <strong>Email</strong>
+            <!-- TODO: replace with real email -->
+            <a href="mailto:info@ranaengineers.com">info@ranaengineers.com</a>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">&#x260E;&#xFE0F;</div>
+          <div>
+            <strong>Phone</strong>
+            <!-- TODO: replace with real phone -->
+            <a href="tel:+10000000000">(000) 000-0000</a>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">&#x1F4CD;</div>
+          <div>
+            <strong>Office</strong>
+            <!-- TODO: replace with real address -->
+            <span>Dallas / Plano, Texas</span>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">&#x23F0;</div>
+          <div>
+            <strong>Hours</strong>
+            <span>Monday &ndash; Friday, 9:00 AM &ndash; 5:00 PM CT</span>
+          </div>
+        </div>
+      </div>
+
+      <!--
+        Contact form submission:
+        The cheapest + simplest option that works on Vercel (no backend needed) is Web3Forms.
+        1. Sign up at https://web3forms.com/ — it's free for 250 submissions/mo.
+        2. Create an Access Key for your email address.
+        3. Paste the key into the hidden input below (where it says YOUR_ACCESS_KEY).
+        Alternatively, use Formspree: change the form's action to https://formspree.io/f/YOUR_FORM_ID
+        and remove the hidden access_key input.
+      -->
+      <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY" />
+        <input type="hidden" name="subject" value="New enquiry — ranaengineers.com" />
+        <input type="hidden" name="from_name" value="Rana Engineers website" />
+
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div>
+          <label for="phone">Phone (optional)</label>
+          <input type="tel" id="phone" name="phone" />
+        </div>
+        <div>
+          <label for="project">Project type</label>
+          <input type="text" id="project" name="project" placeholder="e.g. Drainage study, Traffic impact analysis, Foundation inspection" />
+        </div>
+        <div>
+          <label for="message">Tell us about your project</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <div class="form-status" role="status"></div>
+        <button type="submit" class="btn" style="align-self: flex-start;">Send message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="/images/Logo_2-removebg-preview.png" alt="Rana Engineers" />
+      <p>Civil engineering design, drafting, and consulting for public and private infrastructure projects.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <a href="/services.html#transportation">Transportation</a>
+      <a href="/services.html#traffic">Traffic</a>
+      <a href="/services.html#land">Land Development</a>
+      <a href="/services.html#foundation">Foundation Inspection</a>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="/about.html">About Us</a>
+      <a href="/projects.html">Projects</a>
+      <a href="/blog/">Blog</a>
+      <a href="/contact.html">Contact</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="mailto:info@ranaengineers.com">info@ranaengineers.com</a>
+      <a href="tel:+10000000000">(000) 000-0000</a>
+      <p style="margin-top: .5rem;">Dallas / Plano, Texas</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    &copy; <span id="year"></span> Rana Engineers. All rights reserved.
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - echo "Static site — no dependencies to install"
+    build:
+      commands:
+        - echo "Static site — no build step"
+  artifacts:
+    baseDirectory: /
+    files:
+      - '**/*'
+    exclude:
+      - '.git/**'
+      - 'README.md'
+      - 'amplify.yml'
+  cache:
+    paths: []
